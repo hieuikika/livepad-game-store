@@ -4,7 +4,7 @@
     {
       "id": "ashworth-station",
       "name": "Ashworth Station",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "entry": "index.html",
       "orientation": "landscape",
       "sdkVersion": 1,
@@ -28,9 +28,9 @@
         }
       ],
       "description": "Giữ sân ga qua 15 đợt zombie. Khán giả gọi quái hoặc tiếp tế.",
-      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/ashworth-station-v0.1.0/ashworth-station-0.1.0.zip",
-      "sizeBytes": 235360,
-      "sha256": "3dba0300eef7d6ba39f0dfc4b9c8b1a3de36763f57ef8b27f35de817ebd53614"
+      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/ashworth-station-v0.1.1/ashworth-station-0.1.1.zip",
+      "sizeBytes": 235462,
+      "sha256": "90aa722f783492ebb14e3ba273226a732396aa5432413c2568ad50e539006088"
     }
   ]
 }
