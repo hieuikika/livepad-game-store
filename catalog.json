@@ -160,6 +160,66 @@
       "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/ga-thien-ha-v1.0.0/cover.webp"
     },
     {
+      "id": "galaxy-war",
+      "name": "Galaxy War",
+      "version": "1.0.0",
+      "entry": "index.html",
+      "orientation": "landscape",
+      "sdkVersion": 1,
+      "license": "LivePad + Apache-2.0",
+      "actions": [
+        {
+          "id": "repair",
+          "label": "Hồi 10% giáp",
+          "maxCount": 10,
+          "unit": "lần"
+        },
+        {
+          "id": "escort",
+          "label": "Gọi hộ vệ",
+          "maxCount": 3,
+          "unit": "tàu"
+        },
+        {
+          "id": "squad",
+          "label": "Gọi 5 tàu địch",
+          "maxCount": 4,
+          "unit": "đội"
+        },
+        {
+          "id": "salvo",
+          "label": "Bắn loạt tên lửa",
+          "maxCount": 3,
+          "unit": "loạt"
+        },
+        {
+          "id": "elite",
+          "label": "Gọi tiểu trùm"
+        },
+        {
+          "id": "meteor",
+          "label": "Mưa thiên thạch"
+        },
+        {
+          "id": "boss",
+          "label": "Gọi chiến hạm"
+        },
+        {
+          "id": "void",
+          "label": "Mở hố đen"
+        },
+        {
+          "id": "war",
+          "label": "Tổng tiến công"
+        }
+      ],
+      "description": "Đại chiến ngân hà 3D. Kéo để né, tàu tự ngắm bắn. Khán giả gọi chiến hạm, hộ vệ, mưa thiên thạch hoặc hố đen.",
+      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/galaxy-war-v1.0.0/galaxy-war-1.0.0.zip",
+      "sizeBytes": 945148,
+      "sha256": "a37cc44df83d182236fddcfc53e8c3fb6f359a5857b8fe0af00b6475505b9770",
+      "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/galaxy-war-v1.0.0/cover.webp"
+    },
+    {
       "id": "loi-dieu",
       "name": "Lôi Điểu",
       "version": "1.0.0",
