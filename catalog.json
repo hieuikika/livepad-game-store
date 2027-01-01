@@ -36,6 +36,48 @@
       "sizeBytes": 325643,
       "sha256": "af9b47aa924e23e5c73880209e57d4ed6e122fe1196a9e11025cea22e275be07",
       "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/ashworth-station-v0.2.0/cover.webp"
+    },
+    {
+      "id": "loi-dieu",
+      "name": "Lôi Điểu",
+      "version": "1.0.0",
+      "entry": "index.html",
+      "orientation": "portrait",
+      "sdkVersion": 1,
+      "license": "Proprietary — LivePad",
+      "actions": [
+        {
+          "id": "strike",
+          "label": "Gọi sét",
+          "maxCount": 6,
+          "unit": "tia"
+        },
+        {
+          "id": "spawn_raider",
+          "label": "Gọi tiêm kích",
+          "maxCount": 10,
+          "unit": "chiếc"
+        },
+        {
+          "id": "meteor",
+          "label": "Gọi thiên thạch",
+          "maxCount": 10,
+          "unit": "viên"
+        },
+        {
+          "id": "shield",
+          "label": "Bật khiên 5 giây"
+        },
+        {
+          "id": "overdrive",
+          "label": "Pháo plasma 6 giây"
+        }
+      ],
+      "description": "Kéo để né đạn, hạ 3 chiến hạm. Khán giả gọi sét, tạo khiên hoặc thả thiên thạch.",
+      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/loi-dieu-v1.0.0/loi-dieu-1.0.0.zip",
+      "sizeBytes": 266709,
+      "sha256": "4c809ad2a6169f7c92e7ac945903f553dd8442373667504ad1c72f3d01bed343",
+      "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/loi-dieu-v1.0.0/cover.webp"
     }
   ]
 }
