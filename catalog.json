@@ -4,7 +4,7 @@
     {
       "id": "ashworth-station",
       "name": "Ashworth Station",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "entry": "index.html",
       "orientation": "landscape",
       "sdkVersion": 1,
@@ -12,11 +12,15 @@
       "actions": [
         {
           "id": "spawn_walker",
-          "label": "Gọi zombie thường"
+          "label": "Gọi zombie thường",
+          "maxCount": 10,
+          "unit": "zombie"
         },
         {
           "id": "spawn_runner",
-          "label": "Gọi zombie chạy"
+          "label": "Gọi zombie chạy",
+          "maxCount": 10,
+          "unit": "zombie"
         },
         {
           "id": "heal_player",
@@ -27,10 +31,11 @@
           "label": "Tiếp một băng đạn"
         }
       ],
-      "description": "Giữ sân ga qua 15 đợt zombie. Khán giả gọi quái hoặc tiếp tế.",
-      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/ashworth-station-v0.1.1/ashworth-station-0.1.1.zip",
-      "sizeBytes": 235462,
-      "sha256": "90aa722f783492ebb14e3ba273226a732396aa5432413c2568ad50e539006088"
+      "description": "Sống sót qua 15 đợt zombie dưới ga tàu điện ngầm.",
+      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/ashworth-station-v0.2.0/ashworth-station-0.2.0.zip",
+      "sizeBytes": 325643,
+      "sha256": "af9b47aa924e23e5c73880209e57d4ed6e122fe1196a9e11025cea22e275be07",
+      "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/ashworth-station-v0.2.0/cover.webp"
     }
   ]
 }
