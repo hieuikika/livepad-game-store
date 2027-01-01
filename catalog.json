@@ -120,7 +120,7 @@
     {
       "id": "dung-chop-mat",
       "name": "Đừng Chớp Mắt",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "entry": "index.html",
       "orientation": "landscape",
       "sdkVersion": 1,
@@ -178,10 +178,10 @@
         }
       ],
       "description": "Kinh dị 3D góc nhìn thứ nhất · 7 bản đồ. Bật điện, lấy chìa khóa, thoát khỏi những bức tượng. Có âm thanh và hình ảnh hù bất ngờ. Cần WebGL 2.",
-      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/dung-chop-mat-v1.0.0/dung-chop-mat-1.0.0.zip",
-      "sizeBytes": 71473155,
-      "sha256": "31147c86235f98db9b78744fb0e27ff74085e8e7b56e75057cbd06d6aeb9b33f",
-      "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/dung-chop-mat-v1.0.0/cover.webp"
+      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/dung-chop-mat-v1.0.1/dung-chop-mat-1.0.1.zip",
+      "sizeBytes": 71473511,
+      "sha256": "811f46b6a014f81f4594c5f5299456ed69b6d48a4dad176a08d44222cc7496de",
+      "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/dung-chop-mat-v1.0.1/cover.webp"
     },
     {
       "id": "ga-thien-ha",
