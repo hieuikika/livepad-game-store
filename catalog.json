@@ -330,7 +330,7 @@
     {
       "id": "slash-arena",
       "name": "Slash Arena 3D",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "entry": "index.html",
       "orientation": "portrait",
       "sdkVersion": 1,
@@ -376,10 +376,10 @@
         }
       ],
       "description": "Né lưỡi dao, giữ nguyên khối đậu hoặc bảo vệ pháp sư. 4 đối thủ máy, 2 luật chơi, 9 tương tác LivePad.",
-      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/slash-arena-v1.0.0/slash-arena-1.0.0.zip",
-      "sizeBytes": 204688,
-      "sha256": "bcc2448e5677ec31232f21323d58c6e88921554b20ce9a282a526b7541ffe0c8",
-      "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/slash-arena-v1.0.0/cover.webp"
+      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/slash-arena-v1.0.1/slash-arena-1.0.1.zip",
+      "sizeBytes": 205063,
+      "sha256": "4d3f5c98810b6da326a65451d2df667bba02e6f7231e4743e0a3205a8555824e",
+      "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/slash-arena-v1.0.1/cover.webp"
     }
   ]
 }
