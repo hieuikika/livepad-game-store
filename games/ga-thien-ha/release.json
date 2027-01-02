@@ -1,0 +1,42 @@
+{
+  "id": "ga-thien-ha",
+  "name": "Gà Thiên Hà",
+  "version": "1.0.0",
+  "entry": "index.html",
+  "orientation": "portrait",
+  "sdkVersion": 1,
+  "license": "LivePad + MIT / OFL",
+  "actions": [
+    {
+      "id": "flock",
+      "label": "Gọi thêm 5 gà",
+      "maxCount": 10,
+      "unit": "đàn"
+    },
+    {
+      "id": "boost",
+      "label": "Tăng sức mạnh đạn"
+    },
+    {
+      "id": "rain",
+      "label": "Mưa trứng"
+    },
+    {
+      "id": "giant",
+      "label": "Gọi gà khổng lồ"
+    },
+    {
+      "id": "boss",
+      "label": "Gọi siêu trùm"
+    },
+    {
+      "id": "life",
+      "label": "Thêm mạng"
+    }
+  ],
+  "description": "Kéo tàu bắn gà qua các đợt vô tận. Khán giả gọi mưa trứng, gà khổng lồ, siêu trùm hoặc tiếp sức.",
+  "packageUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/ga-thien-ha-v1.0.0/ga-thien-ha-1.0.0.zip",
+  "sizeBytes": 180964,
+  "sha256": "165c1f84794c0b6b4b9c80b90ebdb490c29b2bd98cc1c291027582f5c7913981",
+  "coverUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/ga-thien-ha-v1.0.0/cover.webp"
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi" translate="no">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Lôi Điểu · LivePad</title>
+<link rel="stylesheet" href="flight.css">
+</head>
+<body>
+<main id="shell">
+ <canvas id="space" aria-label="Phi thuyền tự bắn. Kéo để di chuyển."></canvas>
+ <div id="hud" hidden>
+  <header><div id="armor"><div class="eyebrow">GIÁP</div><div id="pips"></div></div>
+   <div class="score"><strong id="score">000000</strong><small id="stage">KHU 01</small></div>
+   <button id="pause" class="icon" aria-label="Tạm dừng"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg></button>
+  </header>
+  <div id="bossBar" hidden><div id="bossName"></div><div class="gauge"><div id="bossHp"></div></div></div>
+  <div id="buff"></div>
+  <div id="notice" role="status"></div>
+  <div id="banner"><b></b><span></span></div>
+  <div id="combo"></div>
+  <div id="pulse"><button id="nova" aria-label="Kích hoạt xung điện">
+    <svg viewBox="0 0 24 24"><path d="M14 1 3 14h7l-1 9 12-14h-8Z"/></svg></button><small id="charge"></small></div>
+  <button id="demo" hidden>LP</button>
+  <div id="demoPane" hidden></div>
+ </div>
+ <section id="landing">
+  <div id="poster"></div><div class="haze"></div>
+  <div class="tools">
+   <div class="brand"><svg viewBox="0 0 40 26" fill="currentColor"><path d="M0 1l14 4 6 12 6-12 14-4-7 9-7 2-6 13-6-13-7-2z"/></svg>LIVEPAD</div>
+   <button class="icon sound" aria-label="Âm thanh"></button><button class="icon" id="help" aria-label="Cách chơi">?</button>
+  </div>
+  <div id="launchPanel">
+    <div class="kicker">BIỆT ĐỘI SẤM SÉT</div>
+    <h1>LÔI <em>ĐIỂU</em></h1>
+    <div class="modes"><button id="story" class="selected">Chiến dịch</button><button id="endless">Vô tận</button></div>
+    <p id="tagline"></p>
+    <button class="primary" id="start">XUẤT KÍCH <i></i></button>
+    <div id="best"></div>
+  </div>
+ </section>
+ <section id="sheet" hidden><article>
+  <div class="kicker" id="sheetTag"></div><h2 id="sheetTitle"></h2>
+  <div id="info"></div>
+  <div class="switches"><button class="sound icon" aria-label="Âm thanh"></button><button id="quality"></button></div>
+  <button class="primary" id="affirm"></button><button id="return">Về căn cứ</button>
+ </article></section>
+</main>
+<script src="livepad-sdk.js"></script>
+<script src="flight.js"></script>
+</body></html>

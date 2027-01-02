@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "id": "dung-chop-mat",
+  "version": "1.0.2",
+  "name": "Đừng Chớp Mắt",
+  "description": "Kinh dị 3D góc nhìn thứ nhất · 7 bản đồ. Bật điện, lấy chìa khóa, thoát khỏi những bức tượng. Có tiếng hét và tiếng gầm lớn, bất ngờ. Cần WebGL 2.",
+  "license": "MIT / CC0 / OFL + LivePad",
+  "orientation": "landscape",
+  "entry": "index.html",
+  "cover": "cover.webp",
+  "actions": [
+    {
+      "id": "charge",
+      "label": "Hồi 25% pin",
+      "maxCount": 4,
+      "unit": "lần"
+    },
+    {
+      "id": "revive",
+      "label": "Thêm mạng",
+      "maxCount": 3,
+      "unit": "mạng"
+    },
+    {
+      "id": "behind",
+      "label": "Bước chân sau lưng",
+      "maxCount": 3,
+      "unit": "lượt"
+    },
+    {
+      "id": "blink",
+      "label": "Ép chớp mắt"
+    },
+    {
+      "id": "dark",
+      "label": "Tắt đèn 3 giây"
+    },
+    {
+      "id": "cry",
+      "label": "Tiếng khóc bên tai"
+    },
+    {
+      "id": "slam",
+      "label": "Đóng sập cửa"
+    },
+    {
+      "id": "summon",
+      "label": "Gọi thêm tượng"
+    },
+    {
+      "id": "scare",
+      "label": "Hù bất ngờ"
+    },
+    {
+      "id": "rush",
+      "label": "Tổng truy đuổi"
+    },
+    {
+      "id": "hell",
+      "label": "Địa ngục 60 giây"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "slash-arena",
+  "name": "Slash Arena 3D",
+  "version": "1.0.1",
+  "entry": "index.html",
+  "orientation": "portrait",
+  "sdkVersion": 1,
+  "license": "LivePad • Three.js (MIT)",
+  "actions": [
+    {
+      "id": "slash",
+      "label": "Hoa hồng · Thêm nhát chém",
+      "maxCount": 10,
+      "unit": "nhát"
+    },
+    {
+      "id": "frost",
+      "label": "Kem · Làm chậm 5 giây"
+    },
+    {
+      "id": "shield",
+      "label": "Finger Heart · Đỡ một đòn"
+    },
+    {
+      "id": "storm",
+      "label": "Donut · Liên hoàn 10 nhát"
+    },
+    {
+      "id": "mirror",
+      "label": "Mũ · Đảo tay 5 giây"
+    },
+    {
+      "id": "mist",
+      "label": "Kính · Màn sương 3 giây"
+    },
+    {
+      "id": "rage",
+      "label": "Sư tử · Cuồng nộ 15 giây"
+    },
+    {
+      "id": "like_heal",
+      "label": "100 tim · Hồi 5%"
+    },
+    {
+      "id": "follow_heal",
+      "label": "Follow · Hồi 10%"
+    }
+  ],
+  "description": "Né lưỡi dao, giữ nguyên khối đậu hoặc bảo vệ pháp sư. 4 đối thủ máy, 2 luật chơi, 9 tương tác LivePad.",
+  "packageUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/slash-arena-v1.0.1/slash-arena-1.0.1.zip",
+  "sizeBytes": 205063,
+  "sha256": "4d3f5c98810b6da326a65451d2df667bba02e6f7231e4743e0a3205a8555824e",
+  "coverUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/slash-arena-v1.0.1/cover.webp"
+}

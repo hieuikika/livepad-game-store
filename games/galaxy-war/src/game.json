@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "galaxy-war",
+  "name": "Galaxy War",
+  "version": "1.0.0",
+  "description": "Đại chiến ngân hà 3D. Kéo để né, tàu tự ngắm bắn. Khán giả gọi chiến hạm, hộ vệ, mưa thiên thạch hoặc hố đen.",
+  "orientation": "landscape",
+  "entry": "index.html",
+  "sdkVersion": 1,
+  "cover": "cover.webp",
+  "license": "LivePad + Apache-2.0",
+  "actions": [
+    {
+      "id": "repair",
+      "label": "Hồi 10% giáp",
+      "maxCount": 10,
+      "unit": "lần"
+    },
+    {
+      "id": "escort",
+      "label": "Gọi hộ vệ",
+      "maxCount": 3,
+      "unit": "tàu"
+    },
+    {
+      "id": "squad",
+      "label": "Gọi 5 tàu địch",
+      "maxCount": 4,
+      "unit": "đội"
+    },
+    {
+      "id": "salvo",
+      "label": "Bắn loạt tên lửa",
+      "maxCount": 3,
+      "unit": "loạt"
+    },
+    {
+      "id": "elite",
+      "label": "Gọi tiểu trùm"
+    },
+    {
+      "id": "meteor",
+      "label": "Mưa thiên thạch"
+    },
+    {
+      "id": "boss",
+      "label": "Gọi chiến hạm"
+    },
+    {
+      "id": "void",
+      "label": "Mở hố đen"
+    },
+    {
+      "id": "war",
+      "label": "Tổng tiến công"
+    }
+  ]
+}

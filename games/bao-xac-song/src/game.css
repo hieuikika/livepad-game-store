@@ -1,0 +1,33 @@
+@font-face{font-family:Pace;src:url(pace.ttf)}*{box-sizing:border-box;user-select:none;-webkit-user-select:none;touch-action:none;-webkit-tap-highlight-color:transparent}body{margin:0;background:#160d30;color:white;font-family:Arial,sans-serif;overflow:hidden;font-weight:700}canvas,section,#hud,#overlay{position:fixed;inset:0;width:100%;height:100%}[hidden]{display:none!important}
+button{cursor:pointer;font:700 max(12px,3.7vh) Arial;color:white;background:#332552;border:1px solid #9275b2;border-radius:2.8vh;padding:2.4vh 3.1vh;min-height:36px;box-shadow:0 .7vh #0f0829;outline-offset:4px}
+button:active{transform:translateY(.5vh);box-shadow:none}button:disabled{opacity:.68}
+#splash{background:linear-gradient(95deg,#0d0926 4%,#1c103dfc 27%,#25144ba8 40%,transparent 60%),url(cover.webp) right 44% / max(100vh,63vw) auto no-repeat,#211139;display:flex;align-items:center}
+#pitch{text-align:center;width:47%;margin-left:2%;transform:rotate(-3deg);display:flex;flex-direction:column;align-items:center}
+h1,h2{font:normal min(11vw,17.6vh)/.86 Pace;margin:0;letter-spacing:-.025em;color:#f6ffc6;-webkit-text-stroke:.95vh #220c37;paint-order:stroke fill;text-shadow:0 .8vh #1cbd91,0 1.7vh #230e4c,0 2.1vh 2.5vh #120825}
+h1 span{font-size:1.28em;color:#ffe85e;text-shadow:0 1.1vh #ff662c,0 1.9vh #39143e}
+#best{font-size:max(12px,3.55vh);color:#ffc9eb;margin:6vh 0 3.2vh}
+.primary{display:block;font:normal 6.4vh/.98 Pace;color:#351033;letter-spacing:.01em;background:linear-gradient(#fff36f,#ffaf17);border:solid .55vh #fff69e;box-shadow:0 1.2vh #ee5818,0 2.1vh #100923;padding:2.7vh 5vh;min-width:34vh}
+#guide{background:none;box-shadow:none;border:0;margin-top:2.8vh}
+#hud{pointer-events:none;text-shadow:0 2px 3px #170832;text-align:center}
+#hud>*{position:absolute}#hud button{pointer-events:auto}
+#squad,#pause,#stats{background:#170e36db;border:.35vh solid #caa0f044;border-radius:3vh;padding:1vh 3vh}
+#squad{left:3%;top:4%;display:flex;align-items:center;gap:2vh;color:#cbff68;font:normal 7.8vh/1 Pace}
+.face{background:#68ecac;color:#320d34;border-radius:35%;font:bold 4vh/5.5vh Arial;width:6vh;box-shadow:0 -.8vh #ff8d1c;transform:rotate(-10deg);text-shadow:none}
+#distance,#zone,#hint,#notice{left:50%;transform:translateX(-50%);white-space:nowrap}
+#distance{top:2%;font:normal 8vh/1 Pace;-webkit-text-stroke:.75vh #261037;paint-order:stroke fill}
+#zone{top:11%;font-size:max(10px,2.8vh);letter-spacing:.06em;background:#1d103bbf;padding:.7vh 2vh;border-radius:1vh}
+#pause{right:3%;top:4%;font:bold 5vh Arial;width:max(40px,11vh);height:max(40px,11vh);padding:0}
+#notice,#hint{font-size:max(11px,3.7vh);background:#180d36e0;border-radius:4vh;max-width:72%;padding:1.25vh 3vh}
+#notice{top:19%;color:#fff367}#hint{bottom:4%;font-size:max(10px,3.1vh)}#stats{left:3%;top:16%;font-size:3.4vh;text-align:left;color:#9cfcff;white-space:pre-line}
+#hint:empty,#stats:empty,#notice:empty{display:none}
+#burst{bottom:5%;right:3%;border-radius:50%;width:19vh;height:19vh;padding:0;display:grid;place-content:center;border:.65vh solid #fff9be;background:conic-gradient(#ffbf19 var(--q),#432375 0);box-shadow:0 .8vh #180b35,0 0 3vh #ffc02e66;text-shadow:0 2px 2px #311338}
+#burst:before{content:'';position:absolute;inset:1.1vh;border-radius:50%;background:#321860}
+#burst span,#burst small{position:relative;font:bold 10vh/.9 Arial;color:#fff270}
+#burst small{font:bold 3.1vh/1.2 Arial;color:white}
+#burst.full:before{background:linear-gradient(#ff9d23,#e2440c)}#burst.full{box-shadow:0 .8vh #98264c,0 0 4vh #ffec61}
+#overlay{background:#100720a8;display:grid;place-items:center}
+article{text-align:center;border:1px solid #9b66b6;background:linear-gradient(145deg,#392365,#1a103c);border-radius:5vh;padding:5vh 6vh;max-width:78vw;box-shadow:0 2vh #130b2a}
+h2{font-size:10vh;line-height:1.15}
+#info{font-size:max(12px,3.9vh);color:#eee6ff;line-height:1.52;margin:4vh 0;white-space:pre-line}#resume{margin:auto}
+#buttons{display:flex;gap:2vh;margin-top:4vh;justify-content:center}
+@media(max-aspect-ratio: 13/10){#splash{background-size:100% 100%,auto 100%;background-position:center,65% center}#pitch{width:70%;background:#160b2acc;border-radius:20px;padding:4vh 0;margin:auto}#info{font-size:min(4.1vw,3.6vh)}.primary{font-size:min(7vw,6vh);min-width:45%;padding:2vh 4vw}article{padding:4vh 3vw;max-width:88vw}#buttons button{font-size:3vw;padding:1.5vh 1.8vw}#hint{font-size:2.5vw}#burst{height:20vw;width:20vw}#burst span{font-size:10vw}#burst small{font-size:3vw}#squad{font-size:5vh;padding:1vh}.face{display:none}}

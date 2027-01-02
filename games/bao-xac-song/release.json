@@ -1,0 +1,80 @@
+{
+  "id": "bao-xac-song",
+  "name": "Bão Xác Sống",
+  "version": "1.0.0",
+  "entry": "index.html",
+  "orientation": "landscape",
+  "sdkVersion": 1,
+  "license": "LivePad + MIT / CC0 / OFL",
+  "actions": [
+    {
+      "id": "spawn_car",
+      "label": "Gọi ô tô",
+      "maxCount": 10,
+      "unit": "xe"
+    },
+    {
+      "id": "reinforce",
+      "label": "Tiếp viện zombie",
+      "maxCount": 10,
+      "unit": "con"
+    },
+    {
+      "id": "shield",
+      "label": "Khiên 5 giây"
+    },
+    {
+      "id": "spawn_truck",
+      "label": "Gọi xe tải bọc thép",
+      "maxCount": 5,
+      "unit": "xe"
+    },
+    {
+      "id": "barricade",
+      "label": "Dựng rào chắn",
+      "maxCount": 10,
+      "unit": "rào"
+    },
+    {
+      "id": "meteor",
+      "label": "Mưa thiên thạch",
+      "maxCount": 6,
+      "unit": "viên"
+    },
+    {
+      "id": "tank",
+      "label": "Gọi xe tăng",
+      "maxCount": 3,
+      "unit": "xe"
+    },
+    {
+      "id": "giant",
+      "label": "Hóa khổng lồ 6 giây"
+    },
+    {
+      "id": "lightning",
+      "label": "Sét quét đường"
+    },
+    {
+      "id": "tornado",
+      "label": "Gọi lốc xoáy",
+      "maxCount": 3,
+      "unit": "cơn"
+    },
+    {
+      "id": "charge",
+      "label": "Nạp năng lượng",
+      "maxCount": 10,
+      "unit": "nấc"
+    },
+    {
+      "id": "boss",
+      "label": "Gọi trùm cơ giáp"
+    }
+  ],
+  "description": "Dẫn đoàn zombie qua 6 khu phố vô tận. Khán giả gọi xe, thả thiên thạch, tiếp quân hoặc bật khiên.",
+  "packageUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/bao-xac-song-v1.0.0/bao-xac-song-1.0.0.zip",
+  "sizeBytes": 382097,
+  "sha256": "db8a635d91967f5ef0c2ff1e90dd4dc6b44b80dbb3dc06cda1029e7935aad0c0",
+  "coverUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/bao-xac-song-v1.0.0/cover.webp"
+}

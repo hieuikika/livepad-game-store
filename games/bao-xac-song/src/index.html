@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Bão Xác Sống</title>
+<link rel="stylesheet" href="game.css">
+<body>
+<canvas id="stage" aria-label="Chạm để nhảy, chạm thêm lần nữa để nhảy kép"></canvas>
+<section id="splash">
+ <div id="pitch">
+ <h1><span>BÃO</span><br>XÁC SỐNG</h1>
+ <div id="best"></div>
+ <button class="primary" id="start" disabled>ĐANG TẢI…</button>
+ <button id="guide">Cách chơi</button>
+ </div>
+</section>
+<div id="hud" hidden>
+ <div id="squad"><div class="face">••</div><span id="number"></span></div>
+ <div id="distance"></div><div id="zone"></div>
+ <button id="pause" aria-label="Tạm dừng">Ⅱ</button>
+ <div id="notice"></div>
+ <div id="stats"></div>
+ <button id="burst" aria-label="Xung điện"><span>ϟ</span><small id="charge"></small></button>
+ <div id="hint"></div>
+</div>
+<div id="overlay" hidden>
+ <article>
+ <h2 id="title"></h2>
+ <div id="info"></div>
+ <button id="resume" class="primary"></button>
+ <div id="buttons"><button id="sound"></button><button id="fx"></button><button id="home">Về sảnh</button></div>
+ </article>
+</div>
+<script src="livepad-sdk.js"></script><script src="game.js"></script>
+</body></html>

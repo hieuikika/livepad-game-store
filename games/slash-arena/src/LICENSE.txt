@@ -1,0 +1,4 @@
+Slash Arena 3D 1.0.1 | LivePad
+Original game code, procedural characters, environments and sound effects for distribution through LivePad. All rights reserved except as noted below.
+Three.js r160: MIT license, see THREE-LICENSE.txt.
+LivePad SDK v1: LivePad.

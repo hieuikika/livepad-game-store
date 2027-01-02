@@ -1,0 +1,37 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>Galaxy War</title>
+<style>
+*{box-sizing:border-box;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#050914;color:white;overflow:hidden;font-family:Arial,sans-serif;font-weight:700}
+[hidden]{display:none!important}canvas,#sky,#shade,#hud,#menu{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#sky{background:center/cover url(orbit0.webp);transform:scale(1.06)}
+#shade{background:radial-gradient(ellipse at center,transparent 52%,#01031588)}
+#menu{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding-left:10vw;background:linear-gradient(90deg,#02081dfa,#040c23b5 27%,transparent 64%)}
+#sig{display:flex;gap:2vh;align-items:center;font-size:clamp(10px,2.5vh,22px);letter-spacing:.4em;color:#9aecff;text-transform:uppercase}
+#sig:before{content:"";width:7vh;height:.7vh;transform:skew(-32deg);background:repeating-linear-gradient(90deg,#53e7ff 0 18%,transparent 18% 25%)}
+h1{font-size:min(15.4vh,9.2vw);line-height:.82;font-family:"Arial Black",Arial,sans-serif;letter-spacing:-.025em;transform:skew(-10deg) scaleX(1.08);transform-origin:left;margin:4vh 0 3.3vh;font-weight:900;filter:drop-shadow(0 5px 0 #0d3460)}
+h1 span{background:linear-gradient(white 30%,#a7d7fd 89%);color:transparent;background-clip:text;-webkit-background-clip:text}h1 b{display:block;color:#44defb;letter-spacing:.01em}
+p{font-size:clamp(12px,3.3vh,24px);line-height:1.45;margin:0 0 5vh;font-weight:500;text-shadow:0 1px 5px #000;color:#e6f5ff}
+button{pointer-events:auto;color:white;background:#061327cb;border:1px solid #83d9ff66;cursor:pointer;font:inherit;min-height:36px;padding:0 1em;font-size:clamp(12px,3vh,21px);letter-spacing:.04em;border-radius:6px}
+button:active{filter:brightness(.75)}
+#play{font-size:clamp(14px,4vh,30px);color:#041127;background:linear-gradient(105deg,#88faff,#36d3fe);padding:0 5vh;height:12vh;min-height:42px;border:none;clip-path:polygon(0 0,100% 0,100% 70%,92% 100%,0 100%);border-radius:0;letter-spacing:.07em}
+#opts{position:fixed;bottom:5vh;right:4vw;display:flex;gap:1vw}#opts button{height:9vh}
+#hud{padding:4vh 3vw;display:flex;align-items:flex-start;justify-content:space-between;text-shadow:0 1px 4px #001;background:linear-gradient(#02071ad9,transparent 19%,transparent 86%,#02071a88)}
+.stat{display:flex;flex-direction:column;gap:1vh}.top{display:flex;align-items:center;gap:1.4vw}small{color:#81eeff;font-size:clamp(10px,2.35vh,18px);letter-spacing:.14em}
+#score,#armor{font-size:clamp(14px,3.7vh,32px);font-variant-numeric:tabular-nums;font-style:italic}
+#wave{position:absolute;top:4vh;left:50%;transform:translateX(-50%);text-align:center;font-size:clamp(14px,4vh,34px);letter-spacing:.07em}
+#hp{height:1.6vh;width:20vw;transform:skew(-17deg);background:#253251;outline:1px solid #b7e6ff33}
+#fill{height:100%;background:#54f4fc;box-shadow:0 0 10px #18caff;transform-origin:left}
+#pause{font-size:19px;min-width:42px;padding:.2em .6em}
+#skill{position:absolute;bottom:5vh;right:4vw;padding:0 3vh;height:12vh;background:#0d294de3;border-color:#4ddcff;color:#97f6ff}
+#notice,#status{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;text-align:center;background:#030c20b5;border-bottom:2px solid #74e6ff;padding:1vh 2vw;top:17%;font-size:clamp(12px,3.6vh,24px)}
+#status{top:auto;bottom:4%;font-size:clamp(10px,2.7vh,18px);border:none;color:#b1fbff}
+#warning{display:none}
+@media(max-aspect-ratio:6/5){#menu{justify-content:flex-start;padding-top:15vh}#opts{bottom:3vh}#skill{bottom:12vh}#wave{font-size:14px}#score{font-size:14px}small{letter-spacing:0}#notice{top:21%}}
+</style></head>
+<body><div id="sky"></div><canvas id="ships"></canvas><canvas id="fx"></canvas><div id="shade"></div>
+<section id="hud" hidden><div class="stat"><div id="armor"></div><div id="hp"><div id="fill"></div></div></div>
+<div id="wave"></div><div class="top"><div class="stat" style="align-items:flex-end"><small>ĐIỂM</small><span id="score">0</span></div><button id="pause" aria-label="Tạm dừng">Ⅱ</button></div>
+<div id="notice" hidden></div><div id="status" hidden></div><button id="skill">TÊN LỬA</button></section>
+<section id="menu"><div id="sig">Đại chiến ngân hà</div><h1><span>GALAXY</span><b>WAR</b></h1><p id="hint">Kéo để né đạn · Tàu tự ngắm bắn<br>Chạm Tên lửa để tấn công mục tiêu.</p>
+<button id="play">XUẤT KÍCH　›</button><div id="opts"><button id="sound">Âm thanh • Bật</button><button id="quality">Đồ họa • Vừa</button></div></section>
+<script src="livepad-sdk.js"></script><script src="galaxy.js"></script></body></html>

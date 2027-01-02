@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "ashworth-station",
+  "name": "Ashworth Station",
+  "version": "0.2.0",
+  "description": "Sống sót qua 15 đợt zombie dưới ga tàu điện ngầm.",
+  "entry": "index.html",
+  "orientation": "landscape",
+  "sdkVersion": 1,
+  "license": "MIT",
+  "actions": [
+    {
+      "id": "spawn_walker",
+      "label": "Gọi zombie thường",
+      "maxCount": 10,
+      "unit": "zombie"
+    },
+    {
+      "id": "spawn_runner",
+      "label": "Gọi zombie chạy",
+      "maxCount": 10,
+      "unit": "zombie"
+    },
+    {
+      "id": "heal_player",
+      "label": "Hồi 10 máu"
+    },
+    {
+      "id": "give_ammo",
+      "label": "Tiếp một băng đạn"
+    }
+  ],
+  "cover": "cover.webp"
+}

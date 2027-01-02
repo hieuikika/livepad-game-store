@@ -1,0 +1,16 @@
+{
+ "schemaVersion":1,"sdkVersion":1,"id":"slash-arena","name":"Slash Arena 3D","entry":"index.html","version":"1.0.1",
+ "description":"Né lưỡi dao, giữ nguyên khối đậu hoặc bảo vệ pháp sư. 4 đối thủ máy, 2 luật chơi, 9 tương tác LivePad.",
+ "orientation":"portrait","license":"LivePad • Three.js (MIT)","cover":"cover.webp",
+ "actions":[
+ {"id":"slash","label":"Hoa hồng · Thêm nhát chém","maxCount":10,"unit":"nhát"},
+ {"id":"frost","label":"Kem · Làm chậm 5 giây"},
+ {"id":"shield","label":"Finger Heart · Đỡ một đòn"},
+ {"id":"storm","label":"Donut · Liên hoàn 10 nhát"},
+ {"id":"mirror","label":"Mũ · Đảo tay 5 giây"},
+ {"id":"mist","label":"Kính · Màn sương 3 giây"},
+ {"id":"rage","label":"Sư tử · Cuồng nộ 15 giây"},
+ {"id":"like_heal","label":"100 tim · Hồi 5%"},
+ {"id":"follow_heal","label":"Follow · Hồi 10%"}
+ ]
+}

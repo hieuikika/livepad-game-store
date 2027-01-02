@@ -1,0 +1,3 @@
+Lôi Điểu 1.0.0 • LivePad
+Original game code and visual effects for LivePad. Cover art and title illustration created with OpenAI image generation. Runtime includes the LivePad game bridge.
+Permission is granted to download this runtime and play it locally, including on livestreams. No additional rights to redistribute the game or its assets are granted here.
