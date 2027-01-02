@@ -32,10 +32,10 @@
         }
       ],
       "description": "Sống sót qua 15 đợt zombie dưới ga tàu điện ngầm.",
-      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/ashworth-station-v0.2.0/ashworth-station-0.2.0.zip",
+      "packageUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/ashworth-station-v0.2.0/ashworth-station-0.2.0.zip",
       "sizeBytes": 325643,
       "sha256": "af9b47aa924e23e5c73880209e57d4ed6e122fe1196a9e11025cea22e275be07",
-      "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/ashworth-station-v0.2.0/cover.webp"
+      "coverUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/ashworth-station-v0.2.0/cover.webp"
     },
     {
       "id": "bao-xac-song",
@@ -112,10 +112,10 @@
         }
       ],
       "description": "Dẫn đoàn zombie qua 6 khu phố vô tận. Khán giả gọi xe, thả thiên thạch, tiếp quân hoặc bật khiên.",
-      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/bao-xac-song-v1.0.0/bao-xac-song-1.0.0.zip",
+      "packageUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/bao-xac-song-v1.0.0/bao-xac-song-1.0.0.zip",
       "sizeBytes": 382097,
       "sha256": "db8a635d91967f5ef0c2ff1e90dd4dc6b44b80dbb3dc06cda1029e7935aad0c0",
-      "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/bao-xac-song-v1.0.0/cover.webp"
+      "coverUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/bao-xac-song-v1.0.0/cover.webp"
     },
     {
       "id": "dung-chop-mat",
@@ -178,10 +178,10 @@
         }
       ],
       "description": "Kinh dị 3D góc nhìn thứ nhất · 7 bản đồ. Bật điện, lấy chìa khóa, thoát khỏi những bức tượng. Có tiếng hét và tiếng gầm lớn, bất ngờ. Cần WebGL 2.",
-      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/dung-chop-mat-v1.0.2/dung-chop-mat-1.0.2.zip",
+      "packageUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/dung-chop-mat-v1.0.2/dung-chop-mat-1.0.2.zip",
       "sizeBytes": 71582201,
       "sha256": "b8dc4039641f805290ab309bcc9ce74e71e1f959a3f54ec7f87432f16c1199bc",
-      "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/dung-chop-mat-v1.0.2/cover.webp"
+      "coverUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/dung-chop-mat-v1.0.2/cover.webp"
     },
     {
       "id": "ga-thien-ha",
@@ -220,10 +220,10 @@
         }
       ],
       "description": "Kéo tàu bắn gà qua các đợt vô tận. Khán giả gọi mưa trứng, gà khổng lồ, siêu trùm hoặc tiếp sức.",
-      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/ga-thien-ha-v1.0.0/ga-thien-ha-1.0.0.zip",
+      "packageUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/ga-thien-ha-v1.0.0/ga-thien-ha-1.0.0.zip",
       "sizeBytes": 180964,
       "sha256": "165c1f84794c0b6b4b9c80b90ebdb490c29b2bd98cc1c291027582f5c7913981",
-      "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/ga-thien-ha-v1.0.0/cover.webp"
+      "coverUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/ga-thien-ha-v1.0.0/cover.webp"
     },
     {
       "id": "galaxy-war",
@@ -280,10 +280,10 @@
         }
       ],
       "description": "Đại chiến ngân hà 3D. Kéo để né, tàu tự ngắm bắn. Khán giả gọi chiến hạm, hộ vệ, mưa thiên thạch hoặc hố đen.",
-      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/galaxy-war-v1.0.0/galaxy-war-1.0.0.zip",
+      "packageUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/galaxy-war-v1.0.0/galaxy-war-1.0.0.zip",
       "sizeBytes": 945148,
       "sha256": "a37cc44df83d182236fddcfc53e8c3fb6f359a5857b8fe0af00b6475505b9770",
-      "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/galaxy-war-v1.0.0/cover.webp"
+      "coverUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/galaxy-war-v1.0.0/cover.webp"
     },
     {
       "id": "loi-dieu",
@@ -322,10 +322,10 @@
         }
       ],
       "description": "Kéo để né đạn, hạ 3 chiến hạm. Khán giả gọi sét, tạo khiên hoặc thả thiên thạch.",
-      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/loi-dieu-v1.0.0/loi-dieu-1.0.0.zip",
+      "packageUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/loi-dieu-v1.0.0/loi-dieu-1.0.0.zip",
       "sizeBytes": 266709,
       "sha256": "4c809ad2a6169f7c92e7ac945903f553dd8442373667504ad1c72f3d01bed343",
-      "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/loi-dieu-v1.0.0/cover.webp"
+      "coverUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/loi-dieu-v1.0.0/cover.webp"
     },
     {
       "id": "slash-arena",
@@ -376,10 +376,10 @@
         }
       ],
       "description": "Né lưỡi dao, giữ nguyên khối đậu hoặc bảo vệ pháp sư. 4 đối thủ máy, 2 luật chơi, 9 tương tác LivePad.",
-      "packageUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/slash-arena-v1.0.1/slash-arena-1.0.1.zip",
+      "packageUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/slash-arena-v1.0.1/slash-arena-1.0.1.zip",
       "sizeBytes": 205063,
       "sha256": "4d3f5c98810b6da326a65451d2df667bba02e6f7231e4743e0a3205a8555824e",
-      "coverUrl": "https://github.com/hieuikika/livepad-game-store/releases/download/slash-arena-v1.0.1/cover.webp"
+      "coverUrl": "https://github.com/hieuikika/livepad_game_store/releases/download/slash-arena-v1.0.1/cover.webp"
     }
   ]
 }
